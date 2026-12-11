@@ -15,10 +15,10 @@ A cozy reading dashboard that keeps your whole reading life in one place.
 - **Goodreads import:** bring in your shelves, ratings, dates and reviews from a CSV export
 - **Automatic covers:** looked up by title through Open Library and Google Books
 
-## Privacy
+## Accounts and privacy
 
-Your books are saved only in your own browser. There is no account and no server storing your library. To look up covers, book titles and authors are sent to Open Library and Google Books.
+Without an account, your books are saved only in your own browser. With a free account, your library is saved to the site's Supabase database and follows you to any device where you sign in. Each person can read and change only their own library, which Row Level Security enforces on the database. To look up covers, book titles and authors are sent to Open Library and Google Books.
 
 ## Built with
 
-HTML, CSS and JavaScript in a single file, with no frameworks.
+HTML, CSS and JavaScript in a single file, with no frameworks. Accounts use [Supabase](https://supabase.com).
